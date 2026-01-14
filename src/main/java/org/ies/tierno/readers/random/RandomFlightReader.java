@@ -21,14 +21,19 @@ public class RandomFlightReader implements FlightReader {
 
     @Override
     public Flight read() {
-        Passenger[] passengers = new Passenger[random.nextInt(120)];
+        Passenger[] passengers = new Passenger[random.nextInt(1,120)];
         for (int i = 0; i < passengers.length; i++) {
             passengers[i] = passengerReader.read();
         }
+        String origin=PLACES[random.nextInt(PLACES.length)];
+        String destination=PLACES[random.nextInt(PLACES.length)];
+        while (origin.equals(destination)){
+            destination=PLACES[random.nextInt(PLACES.length)];
+        }
         return new Flight(
-                random.nextInt(999),
-                PLACES[random.nextInt(PLACES.length)],
-                PLACES[random.nextInt(PLACES.length)],
+                random.nextInt(1,999),
+                origin,
+                destination,
                 "A" + random.nextInt(10),
                 passengers
         );

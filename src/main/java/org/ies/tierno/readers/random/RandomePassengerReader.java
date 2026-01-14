@@ -21,8 +21,8 @@ public class RandomePassengerReader implements PassengerReader {
 
     @Override
     public Passenger read() {
-        String nif = random.nextInt(10000, 100000) + "X";
-        int seat = random.nextInt(120);
+        String nif = random.nextInt(10000000, 99999999) + "X";
+        int seat = random.nextInt(1,120);
         return new Passenger(nif,
                 NAMES[random.nextInt(NAMES.length)],
                 SURNAMES[random.nextInt(SURNAMES.length)],

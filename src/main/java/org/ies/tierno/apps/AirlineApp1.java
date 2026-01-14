@@ -9,7 +9,7 @@ import org.ies.tierno.readers.AirlineReader;
 import java.util.Scanner;
 
 
-public class AirlineApp1 {
+public class AirlineApp1 implements App {
     private final Scanner scanner;
     private final AirlineReader airlineReader;
 
@@ -18,6 +18,7 @@ public class AirlineApp1 {
         this.airlineReader = airlineReader;
     }
 
+    @Override
     public void run() {
         Airline airline = airlineReader.read();
         System.out.println("Qué numero de vuelo busca");

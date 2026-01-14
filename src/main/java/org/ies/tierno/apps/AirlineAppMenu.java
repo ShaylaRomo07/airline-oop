@@ -3,12 +3,12 @@ package org.ies.tierno.apps;
 
 import org.ies.tierno.model.Airline;
 import org.ies.tierno.readers.AirlineReader;
-import org.ies.tierno.readers.AirlineReader;
+
 
 import java.util.Scanner;
 
 
-public class AirlineAppMenu {
+public class AirlineAppMenu implements App {
     private final Scanner scanner;
     private final AirlineReader airlineReader;
 
@@ -17,6 +17,7 @@ public class AirlineAppMenu {
         this.airlineReader = airlineReader;
     }
 
+    @Override
     public void run() {
         Airline airline = airlineReader.read();
         int option;
