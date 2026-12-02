@@ -7,10 +7,10 @@ import java.util.Random;
 
 public class RandomePassengerReader implements PassengerReader {
     private final static String[] NAMES = {
-            "Josh", "Luna", "Sofia", "Pepe", "Facundo", "Shayla", "Andy", "Ariana", "Naiara", "Jose", "Belen","Luis","Erick, Alberto"
+            "Sofia", "Pepe", "Facundo", "Andy", "Ariana", "Naiara", "Belen","Luis","Erick, Alberto"
     };
     private final static String[] SURNAMES = {
-            "Romo", "Cedeño", "Diaz", "Carrasco", "Vazques", "Flores", "Saucas", "Duping", "Limpias"
+             "Diaz", "Carrasco", "Saucas", "Duping", "Limpias"
     };
 
     private final Random random;
